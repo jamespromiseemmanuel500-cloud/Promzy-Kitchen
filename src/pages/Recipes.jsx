@@ -17,7 +17,7 @@ setFavoriteMessage("");
 
   const token = localStorage.getItem("token");
 
-  const response = await fetch("http://localhost:5001/api/favorites", {
+  const response = await fetch("https://promzy-kitchen-1.onrender.com/api/favorites", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

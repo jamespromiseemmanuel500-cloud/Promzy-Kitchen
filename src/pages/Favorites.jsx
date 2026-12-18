@@ -12,7 +12,7 @@ const token = localStorage.getItem("token");
 // Fetch saved recipes
 async function fetchFavorites() {
   try {
-    const response = await fetch("http://localhost:5001/api/favorites", {
+    const response = await fetch("https://promzy-kitchen-1.onrender.com/api/favorites", {
       headers: {
         Authorization: `Bearer ${token}`,
       },
@@ -70,7 +70,7 @@ async function openRecipe(recipeId) {
 async function removeFavorite(id) {
   try {
     const response = await fetch(
-      `http://localhost:5001/api/favorites/${id}`,
+      `https://promzy-kitchen-1.onrender.com/api/favorites/${id}`,
       {
         method: "DELETE",
         headers: {

@@ -13,7 +13,12 @@ const favoriteRoutes = require("./routes/favoriteRoutes");
 const app = express();
 
 // Middleware
-app.use(cors());
+app.use(cors({
+  origin: [
+    "http://localhost:5173",
+    "https://promzy-kitchen.vercel.app"
+  ]
+}));
 app.use(express.json());
 
 // Authentication routes
@@ -35,7 +40,7 @@ message: "Promzy Kitchen backend is working!",
 });
 
 // Server port
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5001;
 
 // Connect database and start server
 connectDB().then(() => {
